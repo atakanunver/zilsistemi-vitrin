@@ -13,6 +13,12 @@ Telegram Kontrollü ve Yerel Metinden Sese (TTS) Destekli Akıllı Okul Zil Sist
 
 Şehit Murat Ustaoğlu Anadolu Lisesi (Kurşunlu / Çankırı) için geliştirilen; eski ve düşük donanımlı yerel sunucularda kararlı çalışan, Telegram botu üzerinden uzaktan kontrol edilebilen, yerel metinden sese (TTS) anons yeteneğine sahip akıllı okul zil ve anons sistemidir.
 
+<p align="center">
+  <img src="docs/ekranlar/mimari-akis.svg" width="900" alt="Architecture: Telegram bot and web panel to Bell PC (scheduler, TTS, ALSA) to amplifier and speakers" />
+</p>
+
+*Architecture overview: Telegram bot and web panel control the Bell PC, which schedules bells and speaks offline TTS announcements through the school amplifier (illustrative diagram, no real data).*
+
 > **School Bell & Public Announcement System:** Lightweight, offline-first school bell and PA automation system designed for low-resource hardware. Features remote Telegram bot administration, scheduled daily ring cycles, and local offline text-to-speech (TTS) announcements.
 
 ---

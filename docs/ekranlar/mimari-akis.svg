@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#475569"/></marker></defs>
+<rect width="1200" height="560" fill="#f8fafc"/>
+<text x="600" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">School Bell &amp; Announcement System - Architecture</text>
+<g font-size="15" fill="#0f172a" text-anchor="middle">
+<rect x="30" y="110" width="220" height="70" rx="10" fill="#dbeafe" stroke="#2563eb"/><text x="140" y="140">Telegram bot</text><text x="140" y="162" font-size="12">/zil /dur /anons /sinav</text>
+<rect x="30" y="300" width="220" height="70" rx="10" fill="#dbeafe" stroke="#2563eb"/><text x="140" y="330">Web panel</text><text x="140" y="352" font-size="12">duty teacher settings</text>
+<rect x="380" y="60" width="440" height="410" rx="14" fill="#fff" stroke="#94a3b8" stroke-dasharray="6 4"/><text x="600" y="90" font-weight="700">Bell PC (Linux, systemd service)</text>
+<rect x="410" y="110" width="170" height="60" rx="10" fill="#fef9c3" stroke="#ca8a04"/><text x="495" y="146">Command handler</text>
+<rect x="620" y="110" width="170" height="60" rx="10" fill="#fef9c3" stroke="#ca8a04"/><text x="705" y="146">Offline TTS</text>
+<rect x="410" y="230" width="170" height="60" rx="10" fill="#dcfce7" stroke="#16a34a"/><text x="495" y="256">Scheduler</text><text x="495" y="276" font-size="12">daily 8-lesson timetable</text>
+<rect x="620" y="230" width="170" height="60" rx="10" fill="#e2e8f0" stroke="#64748b"/><text x="705" y="256">Timetable</text><text x="705" y="276" font-size="12">zil.json</text>
+<rect x="500" y="390" width="200" height="60" rx="10" fill="#fee2e2" stroke="#dc2626"/><text x="600" y="416">ALSA audio mixer</text><text x="600" y="436" font-size="12">amixer / aplay</text>
+<rect x="940" y="110" width="230" height="60" rx="10" fill="#ede9fe" stroke="#7c3aed"/><text x="1055" y="146">Sound card / USB DAC</text>
+<rect x="940" y="230" width="230" height="60" rx="10" fill="#ede9fe" stroke="#7c3aed"/><text x="1055" y="266">Central amplifier</text>
+<rect x="940" y="350" width="230" height="70" rx="10" fill="#ede9fe" stroke="#7c3aed"/><text x="1055" y="380">Floor &amp; yard speakers</text><text x="1055" y="402" font-size="12">bell + announcements</text>
+</g>
+<g stroke="#475569" stroke-width="2" fill="none" marker-end="url(#a)">
+<path d="M250 145 H410"/><path d="M250 335 L440 290"/>
+<path d="M580 140 H620"/><path d="M620 260 H580"/>
+<path d="M495 290 V340 L560 390"/><path d="M705 170 V340 L640 390"/>
+<path d="M700 420 H820 V140 H940"/><path d="M1055 170 V230"/><path d="M1055 290 V350"/>
+</g>
+<text x="600" y="520" text-anchor="middle" font-size="13" fill="#64748b">Illustrative diagram - no real data. Works offline; only the Telegram link needs internet.</text>
+</svg>
