@@ -94,10 +94,9 @@ flowchart TD
 
 ## İlgili Eğitim Teknolojisi Projeleri
 
-Bu sistem, okulumuzda geliştirilen açık kaynaklı Farabi ekosisteminin bir parçasıdır:
-- [**yenifarabi**](https://github.com/atakanunver/yenifarabi): Akıllı tahta sesli asistanı ve okul operasyon monoreposu
+Bu sistem, okulumuzda geliştirilen Farabi ekosisteminin bir parçasıdır:
 - [**farabi-tahta**](https://github.com/atakanunver/farabi-tahta): Sınıf tahtaları için yapay zekâ öğretmen yardımcısı
-- [**farabi-atlas**](https://github.com/atakanunver/farabi-atlas): Çevrimdışı harita laboratuvarı ve coğrafya oyunları
+- [**farabi-atlas**](https://atakanunver.github.io/farabi-atlas/): Çevrimdışı harita laboratuvarı ve coğrafya oyunları
 - [**smual-tanitim**](https://github.com/atakanunver/smual-tanitim): smual.app Dijital Okul portalı vitrini
 - [**tahtayoklama**](https://github.com/atakanunver/tahtayoklama): Tahta dokunmatik yoklama ve zil senkronizasyonu
 
